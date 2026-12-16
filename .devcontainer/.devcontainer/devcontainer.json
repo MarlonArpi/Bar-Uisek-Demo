@@ -1,0 +1,24 @@
+{
+  "name": "Bar UISEK Fullstack",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "21"
+    },
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    }
+  },
+  "forwardPorts": [4200, 8080, 5432],
+  "portsAttributes": {
+    "8080": {
+      "label": "Spring Boot API",
+      "visibility": "public"
+    },
+    "4200": {
+      "label": "Angular App"
+    }
+  }
+}
